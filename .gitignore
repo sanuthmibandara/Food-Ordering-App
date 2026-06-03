@@ -1,4 +1,22 @@
-# Node modules
+node_modules/
+backend/uploads/
+frontend/node_modules/
+*.log
+*.env
+.env
+.expo/
+.vscode/
+android/
+ios/
+build/
+dist/
+npm-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+/.DS_Store
+.idea/
+*.tgz# Node modules
 node_modules/
 
 # Environment variables (sensitive!)
