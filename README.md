@@ -1,4 +1,4 @@
-# WMT Restaurant App
+# Food Ordering App
 
 Full-stack food ordering app (backend API + React Native frontend).
 
@@ -51,12 +51,4 @@ npm run seed:riders    # seed rider users
 npm run delete:orders  # delete all orders (use with caution)
 ```
 
-## Notes & Troubleshooting
-- The backend reads `MONGODB_URI` from the environment; make sure your database is reachable.
-- If you get authentication/permission errors when pushing to GitHub, ensure your local Git user matches your GitHub account.
 
-## License
-Add a license file if you plan to publish this repository.
-
----
-If you want, I can add a `.env.example`, a basic `LICENSE`, or expand the README with API docs and screenshots.
