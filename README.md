@@ -1,4 +1,4 @@
-# Food Ordering App
+# FoodDash - Food Ordering App
 
 Full-stack food ordering app (backend API + React Native frontend).
 
